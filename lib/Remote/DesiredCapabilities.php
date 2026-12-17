@@ -343,7 +343,7 @@ class DesiredCapabilities implements WebDriverCapabilities
     {
         return new static([
             WebDriverCapabilityType::BROWSER_NAME => WebDriverBrowserType::MICROSOFT_EDGE,
-            WebDriverCapabilityType::PLATFORM => WebDriverPlatform::WINDOWS,
+            WebDriverCapabilityType::PLATFORM => WebDriverPlatform::ANY,
         ]);
     }
 
