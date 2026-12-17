@@ -111,7 +111,7 @@ class DesiredCapabilitiesTest extends TestCase
             ['firefox', WebDriverBrowserType::FIREFOX, WebDriverPlatform::ANY],
             ['htmlUnit', WebDriverBrowserType::HTMLUNIT, WebDriverPlatform::ANY],
             ['htmlUnitWithJS', WebDriverBrowserType::HTMLUNIT, WebDriverPlatform::ANY],
-            ['MicrosoftEdge', WebDriverBrowserType::MICROSOFT_EDGE, WebDriverPlatform::WINDOWS],
+            ['MicrosoftEdge', WebDriverBrowserType::MICROSOFT_EDGE, WebDriverPlatform::ANY],
             ['internetExplorer', WebDriverBrowserType::IE, WebDriverPlatform::WINDOWS],
             ['iphone', WebDriverBrowserType::IPHONE, WebDriverPlatform::MAC],
             ['ipad', WebDriverBrowserType::IPAD, WebDriverPlatform::MAC],

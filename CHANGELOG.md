@@ -2,6 +2,8 @@
 This project versioning adheres to [Semantic Versioning](http://semver.org/).
 
 ## Unreleased
+### Fixed
+- Allow Selenium Grid to select an Edge node on any operating system by default.
 
 ## 1.16.0 - 2025-12-29
 ### Fixed
