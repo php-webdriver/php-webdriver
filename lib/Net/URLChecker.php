@@ -18,7 +18,7 @@ class URLChecker
             if ($this->getHTTPResponseCode($url) === 200) {
                 return $this;
             }
-            usleep(self::POLL_INTERVAL_MS);
+            usleep(self::POLL_INTERVAL_MS * 1000);
         }
 
         throw new TimeoutException(sprintf(
@@ -36,7 +36,7 @@ class URLChecker
             if ($this->getHTTPResponseCode($url) !== 200) {
                 return $this;
             }
-            usleep(self::POLL_INTERVAL_MS);
+            usleep(self::POLL_INTERVAL_MS * 1000);
         }
 
         throw new TimeoutException(sprintf(
@@ -66,7 +66,6 @@ class URLChecker
             $code = $info['http_code'];
         } catch (Exception $e) {
         }
-        curl_close($ch);
 
         return $code;
     }
